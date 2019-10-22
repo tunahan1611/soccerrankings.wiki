@@ -10,6 +10,6 @@ De speelkalender van alle ploegen, met de datum waarop deze gespeeld wordt.
 
 De gebruikers van onze site kunnen zich registreren en kunnen ze hun favoriete team(s) selecteren, dan komen de wedstrijden bovenaan bij de kalender. Daarnaast kunnen de gebruikers zich uitloggen en terug inloggen. 
 
-De administrator houdt de kalender bij, slaagt stand op, de gescoorde doelpunten, tegendoelpunten, de gespeelde match, hoeveel keer dat het team heeft gewonnen, verloren en gelijk gespeeld.
+De administrator houdt de kalender bij, slaagt de stand op, de gescoorde doelpunten, tegendoelpunten, de gespeelde match, hoeveel keer dat het team heeft gewonnen, verloren en gelijk gespeeld.
 
-De berekende data maakt het verschil tussen de voor- en tegendoelpunten. Wanneer er een team wint komt er 3 punten bij, als het gelijk is, krijgen beide ploegen 1 punt en voor de verliezende team, geen punten. 
+De berekende data maakt het verschil tussen de voor- en tegendoelpunten. Wanneer er een team wint komt er 3 punten bij, als het gelijk is, krijgen beide ploegen 1 punt en voor het verliezende team, geen punten. 
