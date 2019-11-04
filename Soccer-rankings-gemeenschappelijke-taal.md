@@ -3,22 +3,22 @@
 ### Definitie
 
 ## Klassement
-### Een rangschikking van alle teams in een competitie.
+Een rangschikking van alle teams in een competitie.
 
 ## Competitie
-### Verschillende aantal teams uit hetzelfde land die in één groep zitten.
+Verschillende aantal teams uit hetzelfde land die in één groep zitten.
 
 ## Kalender
-### Dit geeft aan op welke dag een wedstrijd wordt gespeeld.
+Dit geeft aan op welke dag een wedstrijd wordt gespeeld.
 
 ## Wedstrijd
-### Twee teams spelen tegen elkaar en er wordt een stand aangeven.
+Twee teams spelen tegen elkaar en er wordt een stand aangeven.
 
 ## Eindstand
-### De score aan het einde van de wedstrijd.
+De score aan het einde van de wedstrijd.
 
 ## Team/ ploeg
-### Een voetbalorganisatie  
+Een voetbalorganisatie  
 
 **Rules**
 
