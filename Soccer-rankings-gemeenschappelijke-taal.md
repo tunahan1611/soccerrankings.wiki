@@ -13,6 +13,10 @@ Dit geeft aan op welke dag een wedstrijd wordt gespeeld.
 
 ## Wedstrijd
 Twee teams spelen tegen elkaar en er wordt een stand aangeven.
+### Thuis
+Het team speelt op zijn veld en bij de stand staat die links
+### Uit
+Het team die speelt op een ander veld en bij de stand staat die rechts
 
 ## Eindstand
 De score aan het einde van de wedstrijd.
